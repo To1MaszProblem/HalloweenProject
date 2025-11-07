@@ -1,6 +1,6 @@
 # 🎃 Halloween Console Animation (C#)
 
-Projekt w języku **C#**, który wyświetla animowane postacie Halloweenowe w konsoli — **dynie, nietoperze i szkielety** — poruszające się po ekranie.  
+Projekt w języku **C#**, który wyświetla animowane postacie Halloweenowe w konsoli **dynie, nietoperze i szkielety** poruszające się po ekranie.  
 Całość działa w czasie rzeczywistym, tworząc zabawną, "żywą" scenkę Halloweenową w ASCII Art.
 
 ---
